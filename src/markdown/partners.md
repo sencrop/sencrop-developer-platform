@@ -8,7 +8,7 @@ position: 2
 
 The Sencrop API allows a simpler authorization delegation process for its partners program.
 
-The partners API requires you to contact us before being allowed to use it. To do so, please [create an account](https://app.sencrop.com/register) and [contact us then](mailto:api@sencrop.com).
+The partners API requires you to contact us before being allowed to use it. To start a partnership, [please contact us directly](mailto:contact@sencrop.com).
 
 After contacting us, you will get your API credentials (referred to as `<APPLICATION_ID>` and `<APPLICATION_SECRET>` in the code samples) to interact with the partners API endpoint protected via the [Basic Authentication](https://en.wikipedia.org/wiki/Basic_access_authentication) ([RFC 7617](https://tools.ietf.org/html/rfc7617)).
 
